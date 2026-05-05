@@ -20,13 +20,14 @@
 #define APP_WHEEL_RIGHT_ID 100
 
 /*
- * DM motors are on a separate bus from the M3508 wheels, so IDs may also be
- * 1/2. Change APP_DM_MASTER_ID if the Damiao upper computer uses another
- * feedback/master ID.
+ * DM motors are on CAN1. Command IDs are the motor IDs; feedback IDs are the
+ * Master IDs configured in the Damiao tool.
  */
 #define APP_DM_LEFT_ID 1
 #define APP_DM_RIGHT_ID 2
-#define APP_DM_MASTER_ID 0x00
+#define APP_DM_LEFT_FEEDBACK_ID 0x11
+#define APP_DM_RIGHT_FEEDBACK_ID 0x12
+#define APP_DM_MASTER_ID APP_DM_LEFT_FEEDBACK_ID
 
 #define APP_WHEEL_CURRENT_LIMIT 6500
 #define APP_WHEEL_CURRENT_SAFE 2500
